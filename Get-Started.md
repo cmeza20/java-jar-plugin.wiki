@@ -7,7 +7,7 @@
 ```xml
 
 <dependency>
-    <groupId>com.cmeza</groupId>
+    <groupId>com.cmeza.java</groupId>
     <artifactId>jar-plugin</artifactId>
     <version>1.0.0</version>
 </dependency>
