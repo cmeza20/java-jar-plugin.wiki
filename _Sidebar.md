@@ -10,6 +10,5 @@
 
 ***
 ### Logger
-* [JarPluginLog](https://github.com/cmeza20/java-jar-plugin/wiki/JarPluginLog)
-* [Custom JarPluginLog](https://github.com/cmeza20/java-jar-plugin/wiki/Custom-JarPluginLog)
-* [LogLevel](https://github.com/cmeza20/java-jar-plugin/wiki/LogLevel)
+* [Slf4j Api](https://github.com/cmeza20/java-jar-plugin/wiki/Slf4j-Api)
+* [Slf4j Simple Implementation](https://github.com/cmeza20/java-jar-plugin/wiki/Slf4j-Simple-Implementation)
