@@ -63,7 +63,7 @@ public class CustomPlugin implements InterfaceClass {
 ###### JarPlugin initialized
 ```java
 public class Main {
-    public static void main(String[] args) throws JarPluginException {
+    public static void main(String[] args) {
         
         JarPlugin<InterfaceClass> jarPlugin = JarPluginManager.builder(InterfaceClass.class)               
                 .setEntryName("Plugin-Entry")
