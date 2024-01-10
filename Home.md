@@ -16,10 +16,8 @@ Dynamic loading of .Jar files
 ***
 
 ### Logger
-* [JarPluginLog](https://github.com/cmeza20/java-jar-plugin/wiki/JarPluginLog)
-* [Custom JarPluginLog](https://github.com/cmeza20/java-jar-plugin/wiki/Custom-JarPluginLog)
-* [LogLevel](https://github.com/cmeza20/java-jar-plugin/wiki/LogLevel)
-
+* [Slf4j Api](https://github.com/cmeza20/java-jar-plugin/wiki/Slf4j-Api)
+* [Slf4j Simple Implementation](https://github.com/cmeza20/java-jar-plugin/wiki/Slf4j-Simple-Implementation)
 
 ### Example
 
@@ -67,11 +65,9 @@ public class CustomPlugin implements InterfaceClass {
 public class Main {
     public static void main(String[] args) throws JarPluginException {
         
-        JarPlugin<InterfaceClass> jarPlugin = JarPluginManager.builder(InterfaceClass.class)
-                .setLogLevel(LogLevel.INFO)
+        JarPlugin<InterfaceClass> jarPlugin = JarPluginManager.builder(InterfaceClass.class)               
                 .setEntryName("Plugin-Entry")
                 .setDisabledPluginSuffix(".disabled.jar")
-                .setLog(new ConsoleJarPluginLog(LogLevel.INFO))
                 .build();
 
         // Get InterfaceClass from sample.jar
